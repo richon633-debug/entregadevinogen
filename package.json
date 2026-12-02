@@ -1,0 +1,9 @@
+{
+  "name": "entregadevinoextra2026",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12",
+    "@netlify/server": "^0.1.6"
+  }
+}
